@@ -15,8 +15,11 @@ funcionamiento de la aplicación. Lo anterior tiene por fin validar con los estu
 la versión final del producto.
 
 Este prototipo estará compuesto por los siguientes elementos:
+
 ➔ StudentApp: Aplicación mobile para uso de los estudiantes sin vehículo.
+
 ➔ DriverApp: Aplicación mobile que usan los estudiantes que tienen vehículos.
+
 ➔ CarpoolingServer: Encargado de gestionar toda la lógica del sistema.
 
 La comunicación entre los elementos anteriores debe ser utilizando archivos JSON y toda información que sea
