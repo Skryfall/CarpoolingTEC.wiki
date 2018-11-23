@@ -1,1 +1,1 @@
-Imagen de cuadro
+![](https://github.com/Skryfall/CarpoolingTEC/blob/master/images/Criticalidad.PNG)
