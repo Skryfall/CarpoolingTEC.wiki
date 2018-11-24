@@ -1,1 +1,1 @@
-Tareas
+![](https://github.com/Skryfall/CarpoolingTEC/blob/master/images/Tareas%20de%20cada%20integrante.PNG)
