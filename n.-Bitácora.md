@@ -1,1 +1,1 @@
-Bit
+![](https://github.com/Skryfall/CarpoolingTEC/blob/master/images/Bit%C3%A1cora.jpg)
