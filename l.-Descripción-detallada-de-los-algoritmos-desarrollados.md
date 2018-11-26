@@ -1,6 +1,7 @@
 1. Algoritmo Floyd Warshall.
 Algoritmo usado específicamente para encontrar la ruta más corta entre dos nodos de un grafo. El algoritmo primeramente crea una matriz de rutas por defecto.
 ![](https://github.com/Skryfall/CarpoolingTEC/blob/master/images/Tabla%20por%20defecto.PNG)
+
 Luego, se basa en el grafo para realizar una matriz con la distancia que existe entre cada uno de los nodos.
 
 ![](https://github.com/Skryfall/CarpoolingTEC/blob/master/images/Grafo.PNG)
