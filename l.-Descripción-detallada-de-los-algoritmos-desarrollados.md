@@ -5,5 +5,6 @@ Luego, se basa en el grafo para realizar una matriz con la distancia que existe 
 ![](https://github.com/Skryfall/CarpoolingTEC/blob/master/images/Grafo.PNG)
 Ahora, compara cada fila y columna. En el caso en el que el dato que está en la intersección sea más grande que la suma de la fila y columna que está comparando, el algoritmo cambia el valor de la intersección por la suma. También cambia la fila y columna de la interseccion en la matriz de rutas por la fila en la que está comparando.
 ![](https://github.com/Skryfall/CarpoolingTEC/blob/master/images/Comparacion.PNG)
+
 El algoritmo termina cuando compare todas las filas y columnas. El resultado será la matriz de rutas totalmente modificada.
 
