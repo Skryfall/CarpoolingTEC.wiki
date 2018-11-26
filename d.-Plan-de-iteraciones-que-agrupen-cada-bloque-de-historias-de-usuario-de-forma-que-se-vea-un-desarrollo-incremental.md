@@ -1,1 +1,1 @@
-Imagen de plan
+![](https://github.com/Skryfall/CarpoolingTEC/blob/master/images/Plan%20de%20iteraciones.jpg)
